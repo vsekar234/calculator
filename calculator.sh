@@ -3,4 +3,7 @@
 x=a+b;
 
 #Subtraction
-x=a-b;
+x=a-b
+
+#Division is added
+x=a/b
