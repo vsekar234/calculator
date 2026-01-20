@@ -7,3 +7,5 @@ x=a-b
 
 #Division is added
 x=a/b
+
+# Adding percentage functionality
