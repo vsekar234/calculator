@@ -9,3 +9,4 @@ x=a-b
 x=a/b
 
 # Adding percentage functionality
+# Adding Modulus
